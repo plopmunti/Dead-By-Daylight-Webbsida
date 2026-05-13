@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Knight | Tarhos Kovács</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="killers-body">
+
+<nav class="navbar">
+<div class="nav-logo">BEHAVIOR STUDIOS</div>
+<ul class="nav-links">
+<li><a href="index.html">HOME</a></li>
+<li><a href="killers.html">DISCOVER</a></li>
+<li><a href="news.html">NEWS</a></li>
+<li><a href="platforms.html">PLATFORMS</a></li>
+</ul>
+</nav>
+
+<main class="killers-container">
+<h1 class="page-title">THE KNIGHT</h1>
+
+<div class="gallery-container">
+<div class="main-display">
+<img id="main-img" src="knight.game.jpg" alt="The Knight Main">
+</div>
+
+<div class="image-nav">
+<button class="nav-btn" onclick="swapImage('knight.game.jpg')">IN-GAME</button>
+<button class="nav-btn" onclick="swapImage('knight.gen.jpg')">GENERATOR</button>
+<button class="nav-btn" onclick="swapImage('knight.stunned.jpg')">STUNNED</button>
+</div>
+</div>
+
+<div class="info-text">
+<p> The knight is a killer in dead by daylight than can summon many other ghost knights to help him hunt down survivors. His special perk 'no where to hide' is a favorite for many killer players as it lets them see survivors in a 24 meter radius after they damage a generator. </p>
+</div>
+</main>
+
+<script>
+function swapImage(fileName) {
+document.getElementById('main-img').src = fileName;
+}
+</script>
+</body>
+</html>

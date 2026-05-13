@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chucky | The Good Guy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="killers-body">
+
+<nav class="navbar">
+<div class="nav-logo">BEHAVIOR STUDIOS</div>
+<ul class="nav-links">
+<li><a href="index.html">HOME</a></li>
+<li><a href="killers.html">DISCOVER</a></li>
+<li><a href="news.html">NEWS</a></li>
+<li><a href="platforms.html">PLATFORMS</a></li>
+</ul>
+</nav>
+
+<main class="killers-container">
+<h1 class="page-title">CHUCKY</h1>
+
+<div class="gallery-container">
+<div class="main-display">
+<img id="main-img" src="chucky.game.jpg" alt="Chucky Main">
+</div>
+
+<div class="image-nav">
+<button class="nav-btn" onclick="swapImage('chucky.game.jpg')">THE DOLL</button>
+<button class="nav-btn" onclick="swapImage('chucky.play.png')">PLAY TIME</button>
+<button class="nav-btn" onclick="swapImage('chucky.run.avif')">ON THE PROWL</button>
+</div>
+</div>
+
+<div class="info-text">
+<p> Chucky or also called the good guy in dead by daylight is a killer with a short height and reduced terror radius. Many beginner survivors struggle to play against him because he is the shortest killer in the game, which makes him hard to see behind objects like grass or barrels. </p>
+</div>
+</main> 
+
+<script>
+function swapImage(fileName) {
+document.getElementById('main-img').src = fileName;
+}
+</script>
+</body>
+</html>

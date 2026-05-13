@@ -1,0 +1,428 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    
+    body {
+    background-color: #000;
+    font-family: 'Arial Black', sans-serif;
+    }
+    
+    .killers-body {
+    overflow-y: auto !important;
+    }
+    
+    /* Navigation */
+    .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    border-bottom: 2px solid #ff1a1a;
+    }
+    
+    .nav-logo {
+    font-size: 1.5rem;
+    color: #ff1a1a;
+    font-weight: bold;
+    letter-spacing: 3px;
+    }
+    
+    .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    }
+    
+    .nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    }
+    
+    .nav-links li a:hover, .nav-links li a.active {
+    color: #ff1a1a;
+    }
+    
+    /* Main Buttons */
+    .main-btn {
+    padding: 25px 40px;
+    background: transparent;
+    border: 2px solid #ff1a1a;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    }
+    
+    .main-btn:hover {
+    background-color: #ff1a1a;
+    box-shadow: 0 0 15px #ff1a1a;
+    }
+    
+    /* Background Video */
+    .video-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    }
+    
+    #bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    
+    .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.8) 100%);
+    }
+    
+    .menu-content {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    }
+    
+    .title {
+    font-size: clamp(2.5rem, 10vw, 6rem);
+    color: #ff1a1a;
+    text-shadow: 0 0 15px rgba(255, 26, 26, 0.7);
+    }
+    
+    .tagline {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.8;
+    }
+    
+    /* Killer List Cards */
+    .killers-container {
+    padding-top: 120px;
+    padding-bottom: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    }
+    
+    .killers-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    }
+    
+    .killer-link {
+    text-decoration: none;
+    width: 80%; /* Controls the card size */
+    display: block;
+    }
+    
+    .killer-item {
+    width: 100%;
+    border: 2px solid #ff1a1a;
+    background: #0a0a0a;
+    overflow: hidden;
+    transition: 0.3s;
+    }
+    
+    .image-box {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    }
+    
+    .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    
+    .killer-item h3 {
+    padding: 15px;
+    color: #fff;
+    border-top: 2px solid #ff1a1a;
+    }
+    
+    .killer-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #ff1a1a;
+    }
+    
+    /* Gallery Styles */
+    .gallery-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto 40px;
+    border: 3px solid #ff1a1a;
+    background: #000;
+    }
+    
+    .main-display {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    }
+    
+    .main-display img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    }
+    
+    .image-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px;
+    background: #111;
+    border-top: 2px solid #ff1a1a;
+    }
+    
+    .nav-btn {
+    padding: 12px 25px;
+    background: transparent;
+    border: 1px solid #ff1a1a;
+    color: #fff;
+    cursor: pointer;
+    font-family: 'Arial Black', sans-serif;
+    }
+    
+    .nav-btn:hover {
+    background: #ff1a1a;
+    }
+    
+    .info-text {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #ccc;
+    font-family: sans-serif;
+    }
+    
+/* News Section Styles */
+.news-article {
+    width: 80%;
+    margin: 0 auto;
+    background: #0a0a0a;
+    border: 2px solid #ff1a1a;
+    text-align: left; /* Better for reading articles */
+    }
+    
+    .news-image-box {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    overflow: hidden;
+    border-bottom: 2px solid #ff1a1a;
+    }
+    
+    .news-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    
+    .news-content {
+    padding: 30px;
+    }
+    
+    .news-content h2 {
+    color: #ff1a1a;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    }
+    
+    .news-date {
+    color: #888;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    }
+    
+    .news-content p {
+    color: #fff;
+    line-height: 1.8;
+    font-family: sans-serif;
+    }
+        
+
+/* Platforms Page Styles */
+.platform-card {
+    width: 80%;
+    margin: 0 auto;
+    background: #0a0a0a;
+    border: 2px solid #ff1a1a;
+    overflow: hidden;
+    }
+    
+    .platform-image {
+    width: 100%;
+    height: auto;
+    border-bottom: 2px solid #ff1a1a; 
+    }
+    
+    .platform-image img { 
+    width: 100%;
+    display: block;
+    }
+    
+    .platform-info {
+    padding: 40px;
+    }
+    
+    .platform-info h2 {
+    color: #ff1a1a;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    }
+    
+    .platform-list {
+    list-style: none;
+    color: #fff;
+    font-family: 'Arial Black', sans-serif;
+    line-height: 2.5;
+    font-size: 1.1rem;
+    }
+    
+    .platform-list li {
+    border-bottom: 1px solid #333;
+    padding: 5px 0;
+    }
+    
+    .platform-list li:last-child {
+    border-bottom: none;
+    }
+
+/* RESPONSIVE OPTIMIZATION */
+
+/* For Tablets and Phones */
+@media (max-width: 768px) {
+    .navbar {
+    padding: 15px 20px;
+    flex-direction: column; /* Stacks logo above links */
+    gap: 10px;
+    }
+    
+    .nav-links {
+    gap: 15px;
+    }
+    
+    .nav-links li a {
+    font-size: 0.7rem; /* Smaller text for small screens */
+    }
+    
+    .title {
+    font-size: 3rem; /* Prevents title from clipping */
+    letter-spacing: 5px;
+    }
+    
+    .killer-link {
+    width: 95%; /* Cards take up more space on mobile */
+    }
+    
+    .image-box {
+    height: 180px; /* Shorter boxes for mobile scrolling */
+    }
+    
+    .gallery-container {
+    width: 95%;
+    }
+    
+    .main-display {
+    height: 300px; /* Smaller gallery for mobile */
+    }
+    
+    .image-nav {
+    flex-wrap: wrap; /* Buttons will wrap to a new line if they don't fit */
+    padding: 15px;
+    }
+    
+    .nav-btn {
+    padding: 8px 15px;
+    font-size: 0.6rem;
+    }
+    }
+    
+    /* MOBILE & TABLET OPTIMIZATIONS */
+@media (max-width: 768px) {
+    /* Fix the Navbar to stay readable */
+    .navbar {
+    padding: 10px;
+    flex-direction: column;
+    text-align: center;
+    }
+    
+    .nav-links {
+    padding-top: 10px;
+    gap: 15px;
+    justify-content: center;
+    }
+    
+    .nav-logo {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    }
+    
+    /* Fix the content layout */
+    .menu-content {
+    padding: 0 20px;
+    text-align: center;
+    }
+    
+    /* Shrink the main button so it doesn't swallow the screen */
+    .main-btn {
+    padding: 15px 30px;
+    font-size: 0.9rem;
+    width: 80%; /* Makes it a nice big touch target */
+    max-width: 300px;
+    }
+    
+    /* Fix Gallery and News sections */
+    .main-display {
+    height: 250px; /* Shorter for phone screens */
+    }
+    
+    .news-article, .platform-card {
+    width: 95%; /* Use almost full width on mobile */
+    }
+    
+    .news-content h2 {
+    font-size: 1.5rem;
+    }
+    }
+    
+    /* SMALL PHONE FIXES */
+    @media (max-width: 480px) {
+    .nav-links li a {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    }
+    
+    .title {
+    font-size: 2.5rem;
+    }
+    }
+    

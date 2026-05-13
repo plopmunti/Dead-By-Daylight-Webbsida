@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Xenomorph | The Perfect Organism</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="killers-body">
+
+<nav class="navbar">
+<div class="nav-logo">BEHAVIOR STUDIOS</div>
+<ul class="nav-links">
+<li><a href="index.html">HOME</a></li>
+<li><a href="killers.html">DISCOVER</a></li>
+<li><a href="news.html">NEWS</a></li>
+<li><a href="platforms.html">PLATFORMS</a></li>
+</ul>
+</nav>
+
+<main class="killers-container">
+<h1 class="page-title">THE XENOMORPH</h1>
+
+<div class="gallery-container">
+<div class="main-display">
+<img id="main-img" src="Xenomorph.dbd.png" alt="The Xenomorph Main">
+</div>
+
+<div class="image-nav">
+<button class="nav-btn" onclick="swapImage('Xenomorph.run.png')">MAIN LOOK</button>
+<button class="nav-btn" onclick="swapImage('xenomorph.attack.png')">ATTACK</button>
+<button class="nav-btn" onclick="swapImage('xenomorph.hook.jpg')">ON THE HOOK</button>
+</div>
+</div>
+
+<div class="info-text">
+<p> The Xenomorph is a killer with good map pressure and has a tail it can attack survivors with. He can go inside his tunnels and ambush survivors before they even notice. </p>
+</div>
+</main>
+
+<script>
+function swapImage(fileName) {
+document.getElementById('main-img').src = fileName;
+}
+</script>
+</body>
+</html>

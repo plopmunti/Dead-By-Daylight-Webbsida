@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Nurse | Sally Smithson</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="killers-body">
+
+<nav class="navbar">
+<div class="nav-logo">BEHAVIOR STUDIOS</div>
+<ul class="nav-links">
+<li><a href="index.html">HOME</a></li>
+<li><a href="killers.html">DISCOVER</a></li>
+<li><a href="news.html">NEWS</a></li>
+<li><a href="platforms.html">PLATFORMS</a></li>
+</ul>
+</nav>
+
+<main class="killers-container">
+<h1 class="page-title">THE NURSE</h1>
+
+<div class="gallery-container">
+<div class="main-display">
+<img id="main-img" src="nurse.look.avif" alt="The Nurse Main">
+</div>
+
+<div class="image-nav">
+<button class="nav-btn" onclick="swapImage('nurse.look.avif')">LOOK</button>
+<button class="nav-btn" onclick="swapImage('nurse.stand.avif')">STANCE</button>
+<button class="nav-btn" onclick="swapImage('nurse.dbd.jpg')">LEGACY</button>
+</div>
+</div>
+
+<div class="info-text">
+<p> The nurse is considered to be one of the strongest killers in dead by daylight because she can ignore the games physics with her unique power 'blink' and go through walls to hit survivors. </p>
+</div>
+</main>
+
+<script>
+function swapImage(fileName) {
+document.getElementById('main-img').src = fileName;
+}
+</script>
+</body>
+</html>
